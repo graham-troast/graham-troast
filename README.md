@@ -1,4 +1,4 @@
-## Hi there 👋
+## Graham Troast | Problem-Solving, Programming, and Chess
 
 <!--
 **graham-troast/graham-troast** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I happened upon the world of programming in high school, where a class had me using Code.org for some simple assignments. I soon
+found myself attempting to program the game of chess with my friend, creating complicated functions and sharing code with him
+in very rudimentary ways. This task was way beyond my capabilities at the time, but I loved the challenge nonetheless.
+Since then, I've gone on to not only complete a Computer Science degree, but also to creating many (more successful) projects of my own.
+Some of them are showcased here, and I plan on updating this page with even more in the future.
